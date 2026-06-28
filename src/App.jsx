@@ -6,6 +6,9 @@ import Signup from './pages/Signup';
 import ForgotPassword from './pages/ForgotPassword';
 import ResetPassword from './pages/ResetPassword';
 import CreateNewPassword from './pages/CreateNewPassword';
+import Todo from './pages/Todo';
+import Books from './pages/Books';
+import ProductDetails from './pages/ProductDetails';
 
 function App() {
   return (
@@ -18,8 +21,11 @@ function App() {
           <Route path="forgot-password" element={<ForgotPassword />} />
           <Route path="reset-password" element={<ResetPassword />} />
           <Route path="create-new-password" element={<CreateNewPassword />} />
-          <Route path="books" element={<div className="text-center py-20">Books Page Placeholder</div>} />
+
+          <Route path="books" element={<Books />} />
+          <Route path="product-details" element={<ProductDetails />} />
           <Route path="about" element={<div className="text-center py-20">About Us Placeholder</div>} />
+          <Route path="todo" element={<Todo />} />
         </Route>
       </Routes>
     </Router>
